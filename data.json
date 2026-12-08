@@ -937,6 +937,20 @@
    "date": "2026-11-16",
    "name": "Ricardo",
    "count": 1
+  },
+  {
+   "id": "e1796693830026",
+   "batch": "b1796693829786",
+   "type": "game",
+   "date": "2026-12-07",
+   "win": [
+    "Luizinho",
+    "Junior"
+   ],
+   "los": [
+    "Max",
+    "Nildo"
+   ]
   }
  ]
 }
